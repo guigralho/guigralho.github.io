@@ -1,15 +1,21 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guilherme Gralho</title>
-<meta name="description" content="Desenvolvedor full stack sênior e tech lead. Laravel, React e agentes de IA, com projetos que você pode experimentar.">
+<meta name="description" content="Senior full stack developer and tech lead. Laravel, React and AI agents, with projects you can try out.">
 <link rel="canonical" href="https://guigralho.github.io/">
-<meta property="og:type" content="website"><meta property="og:url" content="https://guigralho.github.io/"><meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Guilherme Gralho"><meta property="og:description" content="Desenvolvedor full stack sênior e tech lead. Laravel, React e agentes de IA, com projetos que você pode experimentar."><meta property="og:image" content="https://guigralho.github.io/og.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://guigralho.github.io/"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:title" content="Guilherme Gralho"><meta property="og:description" content="Senior full stack developer and tech lead. Laravel, React and AI agents, with projects you can try out."><meta property="og:image" content="https://guigralho.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;700&family=Funnel+Sans:wght@400;600&family=JetBrains+Mono&display=swap">
+<script>
+{let l=new URLSearchParams(location.search).get('lang');
+try{if(l==='pt'||l==='en')localStorage.setItem('lang',l);else l=localStorage.getItem('lang')}catch{}
+if(l==='pt'){document.documentElement.lang='pt-BR';document.documentElement.classList.add('i18n-wait')}}
+</script>
 <style>
+.i18n-wait body{visibility:hidden}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c0f2e);--ink:light-dark(#11132b,#eceefe);--soft:light-dark(#555a7c,#a9aeda);--line:light-dark(#d9dbea,#2c3168);--blue:light-dark(#2430d6,#1a23a6);--link:light-dark(#2430d6,#aab2ff);--pink:#ffb0d0;--tint:light-dark(#ffe3ee,#3a1f45)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,6 +36,7 @@ a{color:var(--link);text-underline-offset:3px}
 nav{display:flex;flex-wrap:wrap;gap:0 22px;margin:0 0 clamp(28px,5vw,64px)}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 nav a:hover{text-decoration:underline}
+nav .lang{border:1.5px solid #ffffff80;border-radius:99px;min-height:36px;padding:0 14px;margin:4px 0;font-size:15px}
 nav a:first-child{font-weight:600;margin-right:auto}
 .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
 .lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;margin:20px 0 28px}
@@ -211,101 +218,255 @@ button{-webkit-tap-highlight-color:transparent}
 </style></head><body>
 
 <header class="band blue hero"><div class="in">
-<nav aria-label="Principal"><a href="#topo">Guilherme Gralho</a><a href="#projetos">Projetos</a><a href="#open-source">Open source</a><a href="#stack">Stack</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></nav>
+<nav aria-label="Main"><a href="#topo">Guilherme Gralho</a><a href="#projetos">Projects</a><a href="#open-source">Open source</a><a href="#stack">Stack</a><a href="#trajetoria">Career</a><a href="#contato">Contact</a><a id="lang" class="lang" href="?lang=pt" lang="pt-BR">Português</a></nav>
 <div class="top" id="topo">
 <div><h1>Guilherme Gralho</h1>
-<p class="lead">Desenvolvedor full stack sênior e tech lead, com mais de 14 anos de experiência. Construo sistemas de gestão com Laravel e React, modernizo sistemas antigos e trabalho em uma plataforma de agentes de IA.</p>
-<a class="btn" href="#projetos">Ver projetos</a></div>
-<div><div class="map" id="map"><svg aria-hidden="true"></svg><div class="col t" role="group" aria-label="Tecnologias"></div><div class="col p" role="group" aria-label="Projetos"></div></div>
-<p class="cap" id="cap" aria-live="polite">Cada linha liga uma tecnologia a um projeto que a usa. Escolha qualquer nome para seguir as ligações.</p></div>
+<p class="lead">Senior full stack developer and tech lead with more than 14 years of experience. I build management systems with Laravel and React, modernize legacy systems and work on an AI agent platform.</p>
+<a class="btn" href="#projetos">See projects</a></div>
+<div><div class="map" id="map"><svg aria-hidden="true"></svg><div class="col t" role="group" aria-label="Technologies"></div><div class="col p" role="group" aria-label="Projects"></div></div>
+<p class="cap" id="cap" aria-live="polite">Each line connects a technology to a project that uses it. Pick any name to follow its connections.</p></div>
 </div></div></header>
 
 <main>
 <div id="projetos">
-<section class="band" style="padding-bottom:clamp(36px,5vw,60px)"><div class="in"><h2>Projetos</h2><p style="margin-top:14px">Cada projeto tem uma pequena demonstração para você mexer. Os três primeiros têm código privado: as telas são ilustrações e os dados são fictícios.</p></div></section>
+<section class="band" style="padding-bottom:clamp(36px,5vw,60px)"><div class="in"><h2>Projects</h2><p style="margin-top:14px">Each project comes with a small demo you can play with. The first three have private code, so the screens are illustrations and the data is made up.</p></div></section>
 
 <section class="band pj navy"><div class="in"><div class="txt">
-<h3>Atlas, plataforma de agentes de IA</h3><p class="meta">2026 até hoje, contribuição em equipe</p>
-<p>Plataforma interna em que qualquer profissional monta agentes de IA ligados aos dados e às ferramentas do próprio trabalho.</p>
-<p>Contribuo principalmente nos conectores que ligam os agentes a outros sistemas. A demonstração mostra uma dessas entregas: o nome que a pessoa escreve vira o registro certo antes de ela aprovar a ação.</p>
-<p>Também trabalhei em indicadores de vendas para os agentes, desempenho dos conectores e limite de requisições, e revisei mais de 100 pull requests do time.</p>
-<p class="uses"><b>Feito com</b> Python, FastAPI, PostgreSQL, Redis, Temporal, Next.js, React e TypeScript</p></div>
+<h3>Atlas, an AI agent platform</h3><p class="meta">2026 to present, team contribution</p>
+<p>An internal platform where anyone in the company can build AI agents connected to the data and tools they work with.</p>
+<p>I mostly contribute to the connectors that link agents to other systems. The demo shows one of those features: the name a person types is matched to the right record before they approve the action.</p>
+<p>I also worked on sales metrics for the agents, connector performance and rate limiting, and reviewed more than 100 of the team's pull requests.</p>
+<p class="uses"><b>Built with</b> Python, FastAPI, PostgreSQL, Redis, Temporal, Next.js, React and TypeScript</p></div>
 <div class="demo wait" id="atlas"><div class="chat">
-<p class="b me">Passa a proposta 1042 para Negociação</p>
-<div class="flow"><i></i><span class="ok"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Pedido</span><span class="ok"><svg viewBox="0 0 24 24"><path d="M12 3l2 6 6 3-6 3-2 6-2-6-6-3 6-3z"/></svg>Agente</span><span class="ok"><svg viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/></svg>Conector</span><span><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Aprovação</span></div>
-<div class="appr"><p>Alterar a fase da proposta 1042<br>Negociação <span aria-label="vira">→</span> <b>fase nº 4</b></p><div><button type="button" class="go">Aprovar</button><button type="button" class="ghost again">Ver de novo</button></div></div>
-<p class="b ai off" aria-live="polite">Pronto, a proposta 1042 está em Negociação.</p></div></div></div></section>
+<p class="b me">Move proposal 1042 to Negotiation</p>
+<div class="flow"><i></i><span class="ok"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Request</span><span class="ok"><svg viewBox="0 0 24 24"><path d="M12 3l2 6 6 3-6 3-2 6-2-6-6-3 6-3z"/></svg>Agent</span><span class="ok"><svg viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/></svg>Connector</span><span><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Approval</span></div>
+<div class="appr"><p>Change the stage of proposal 1042<br>Negotiation <span aria-label="becomes">→</span> <b>stage no. 4</b></p><div><button type="button" class="go">Approve</button><button type="button" class="ghost again">Replay</button></div></div>
+<p class="b ai off" aria-live="polite">Done, proposal 1042 is now in Negotiation.</p></div></div></div></section>
 
 <section class="band pj rose alt"><div class="in"><div class="txt">
-<h3>Plataforma de gestão empresarial</h3><p class="meta">2023 até hoje, API e front-end</p>
-<p>Acompanha a empresa da oportunidade de venda ao faturamento e ao RH. Sou o autor da maior parte dos commits da API e trabalho também no front-end, em equipe.</p>
-<p>Entre as entregas recentes estão um servidor MCP, que permite apontar horas conversando com um assistente de IA, e a sincronização em tempo real entre o board do GitHub e as tarefas do sistema.</p>
-<p class="uses"><b>Feito com</b> Laravel, PHP 8.4, React, Redux Toolkit, Tailwind, MySQL, Redis e AWS</p></div>
-<div class="demo" id="gestao"><div class="tabs" role="group" aria-label="Módulos"></div><div class="stage"></div><p class="say"></p></div></div></section>
+<h3>Business management platform</h3><p class="meta">2023 to present, API and front end</p>
+<p>It follows the business from sales opportunity to billing and HR. I wrote most of the API's commits and also work on the front end, as part of a team.</p>
+<p>Recent work includes an MCP server that lets people log hours by chatting with an AI assistant, and real-time sync between the GitHub board and the system's tasks.</p>
+<p class="uses"><b>Built with</b> Laravel, PHP 8.4, React, Redux Toolkit, Tailwind, MySQL, Redis and AWS</p></div>
+<div class="demo" id="gestao"><div class="tabs" role="group" aria-label="Modules"></div><div class="stage"></div><p class="say"></p></div></div></section>
 
 <section class="band pj lilac"><div class="in"><div class="txt">
-<h3>Modernização de um sistema de condomínios</h3><p class="meta">2026, em andamento, projeto solo</p>
-<p>Reescrevo dois aplicativos antigos, o site com área do cliente e o back-office, em um único projeto Laravel, com a meta de manter todas as regras, dados e arquivos.</p>
-<p>Comandos próprios levam os dados módulo a módulo e conferem o resultado contra o banco original. Arquivos que eram públicos ganham controle de acesso, e as senhas em SHA-1 dão lugar à autenticação do Laravel.</p>
-<p class="uses"><b>Feito com</b> Laravel, Inertia, React 19, TypeScript, Tailwind 4, shadcn/ui, MySQL, Pest e PHPStan</p></div>
-<div class="demo cmp" id="cmp"><div class="old"><h4>Cadastro de Condomínios</h4><p>Início | Contratos | Tarefas | Sair</p><table><tr><th>Nome</th><th>Unid.</th><th>Situação</th></tr><tr><td>Ed. Aurora</td><td>48</td><td>ATIVO</td></tr><tr><td>Res. Ipê</td><td>120</td><td>ATIVO</td></tr><tr><td>Vila Sol</td><td>32</td><td>PROPOSTA</td></tr><tr><td>Ed. Jardim</td><td>64</td><td>ATIVO</td></tr></table></div>
-<div class="new"><h4>Condomínios</h4><table><tr><th>Nome</th><th>Unidades</th><th>Situação</th></tr><tr><td>Edifício Aurora</td><td>48</td><td><span class="pill">Ativo</span></td></tr><tr><td>Residencial Ipê</td><td>120</td><td><span class="pill">Ativo</span></td></tr><tr><td>Vila Sol</td><td>32</td><td><span class="pill w">Proposta</span></td></tr><tr><td>Edifício Jardim</td><td>64</td><td><span class="pill">Ativo</span></td></tr></table></div>
-<span class="tag" style="left:14px">CakePHP 2, PHP 5</span><span class="tag" style="right:14px;background:#2430d6">Laravel 13, PHP 8.4</span><div class="bar"></div><input type="range" id="cmpr" min="4" max="96" value="50" aria-label="Comparar a tela antiga com a nova"></div></div></section>
+<h3>Modernizing a condominium management system</h3><p class="meta">2026, in progress, solo project</p>
+<p>I'm rewriting two legacy applications, the website with its customer area and the back office, as a single Laravel project. The goal is to keep every rule, record and file.</p>
+<p>Custom commands migrate the data module by module and check the result against the original database. Files that used to be public get access control, and SHA-1 passwords give way to Laravel authentication.</p>
+<p class="uses"><b>Built with</b> Laravel, Inertia, React 19, TypeScript, Tailwind 4, shadcn/ui, MySQL, Pest and PHPStan</p></div>
+<div class="demo cmp" id="cmp"><div class="old"><h4>Condominium Registry</h4><p>Home | Contracts | Tasks | Log out</p><table><tr><th>Name</th><th>Units</th><th>Status</th></tr><tr><td>Ed. Aurora</td><td>48</td><td>ACTIVE</td></tr><tr><td>Res. Ipê</td><td>120</td><td>ACTIVE</td></tr><tr><td>Vila Sol</td><td>32</td><td>PROPOSAL</td></tr><tr><td>Ed. Jardim</td><td>64</td><td>ACTIVE</td></tr></table></div>
+<div class="new"><h4>Condominiums</h4><table><tr><th>Name</th><th>Unit count</th><th>Status</th></tr><tr><td>Edifício Aurora</td><td>48</td><td><span class="pill">Active</span></td></tr><tr><td>Residencial Ipê</td><td>120</td><td><span class="pill">Active</span></td></tr><tr><td>Vila Sol</td><td>32</td><td><span class="pill w">Proposal</span></td></tr><tr><td>Edifício Jardim</td><td>64</td><td><span class="pill">Active</span></td></tr></table></div>
+<span class="tag" style="left:14px">CakePHP 2, PHP 5</span><span class="tag" style="right:14px;background:#2430d6">Laravel 13, PHP 8.4</span><div class="bar"></div><input type="range" id="cmpr" min="4" max="96" value="50" aria-label="Compare the old screen with the new one"></div></div></section>
 
 <section class="band pj sun alt"><div class="in"><div class="txt">
-<h3>Agenda de palestras e transporte</h3><p class="meta">2023 até hoje, projeto pessoal</p>
-<p>Organiza quem fala, sobre qual tema e em que data, tanto para palestrantes recebidos quanto enviados, com programação em PDF e listas em planilha.</p>
-<p>Também controla os passageiros dos ônibus para eventos, dia a dia. Toque nos lugares para ver a conta mudar.</p>
-<p class="uses"><b>Feito com</b> Laravel, Inertia, Vue 3, Tailwind, MySQL e Redis</p></div>
-<div class="demo" id="onibus"><div class="tabs" role="group" aria-label="Dia"></div><div class="bus"></div><div class="tot" aria-live="polite"><span><b id="pas"></b> passageiros</span><span><b id="val"></b> no dia</span></div><small style="margin-top:8px">Exemplo com passagem de R$ 45</small></div></div></section>
+<h3>Talk and transport scheduling</h3><p class="meta">2023 to present, personal project</p>
+<p>It organizes who speaks, on what topic and when, for both visiting and outgoing speakers, with PDF programs and spreadsheet lists.</p>
+<p>It also tracks bus passengers for events, day by day. Tap the seats to see the total change.</p>
+<p class="uses"><b>Built with</b> Laravel, Inertia, Vue 3, Tailwind, MySQL and Redis</p></div>
+<div class="demo" id="onibus"><div class="tabs" role="group" aria-label="Day"></div><div class="bus"></div><div class="tot" aria-live="polite"><span><b id="pas"></b> passengers</span><span><b id="val"></b> for the day</span></div><small style="margin-top:8px">Example with a R$ 45 fare</small></div></div></section>
 
 <section class="band pj deep"><div class="in"><div class="txt">
-<h3>Captura de fotos para eventos</h3><p class="meta">2019 a 2021, aplicativo e painel</p>
-<p>Aplicativo para fotógrafos registrarem fotos em campo. As imagens e seus dados ficam guardados no aparelho e são enviados na sincronização, para um painel com eventos, fotógrafos e permissões.</p>
-<p>Tire algumas fotos sem internet e depois ligue a conexão.</p>
-<p class="uses"><b>Feito com</b> Ionic 4, Angular 7, TypeScript, Cordova e Laravel 5.6</p></div>
-<div class="demo photo" id="fotos"><div class="phone"><div class="view"><svg viewBox="0 0 180 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="180" height="250" fill="#ff9dc2"/><circle cx="125" cy="78" r="30" fill="#ffe08a"/><path d="M0 160Q50 95 100 145T180 125V250H0z" fill="#6f7bff"/><path d="M0 195Q60 140 120 185T180 175V250H0z" fill="#2430d6"/><path d="M12 12h22M12 12v22M168 12h-22M168 12v22M12 238h22M12 238v-22M168 238h-22M168 238v-22" stroke="#fff" stroke-width="3" fill="none"/></svg></div><button type="button" class="shut" aria-label="Tirar foto"></button></div>
-<div class="side"><button type="button" class="sw" role="switch" aria-checked="false"><i></i><span>Sem internet</span></button><div><h4>No aparelho: <span id="nq">0</span></h4><div class="q" id="qa"></div></div><div><h4>No painel: <span id="np">0</span></h4><div class="q" id="qb"></div></div></div></div></div></section>
+<h3>Photo capture for events</h3><p class="meta">2019 to 2021, app and dashboard</p>
+<p>An app for photographers to take photos in the field. Images and their data are stored on the device and uploaded when it syncs, to a dashboard with events, photographers and permissions.</p>
+<p>Take a few photos offline, then turn the connection on.</p>
+<p class="uses"><b>Built with</b> Ionic 4, Angular 7, TypeScript, Cordova and Laravel 5.6</p></div>
+<div class="demo photo" id="fotos"><div class="phone"><div class="view"><svg viewBox="0 0 180 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="180" height="250" fill="#ff9dc2"/><circle cx="125" cy="78" r="30" fill="#ffe08a"/><path d="M0 160Q50 95 100 145T180 125V250H0z" fill="#6f7bff"/><path d="M0 195Q60 140 120 185T180 175V250H0z" fill="#2430d6"/><path d="M12 12h22M12 12v22M168 12h-22M168 12v22M12 238h22M12 238v-22M168 238h-22M168 238v-22" stroke="#fff" stroke-width="3" fill="none"/></svg></div><button type="button" class="shut" aria-label="Take photo"></button></div>
+<div class="side"><button type="button" class="sw" role="switch" aria-checked="false"><i></i><span>Offline</span></button><div><h4>On device: <span id="nq">0</span></h4><div class="q" id="qa"></div></div><div><h4>On dashboard: <span id="np">0</span></h4><div class="q" id="qb"></div></div></div></div></div></section>
 </div>
 
 <section class="band blue pj" style="--bgp:var(--blue);--fg:#fff" id="open-source"><div class="in">
-<div class="txt" style="justify-items:start"><h2>Um pacote PHP para arquivos de ponto</h2>
-<p>O afd-generator monta o AFD, arquivo de texto de posições fixas usado por relógios de ponto no Brasil. Registre um ponto e veja a linha que ele geraria.</p>
-<p>Publiquei em 2020 com licença MIT, e hoje ele também roda na plataforma de gestão descrita acima.</p>
-<a class="btn" href="https://github.com/guigralho/afd-generator">Ver no GitHub</a></div>
+<div class="txt" style="justify-items:start"><h2>A PHP package for time clock files</h2>
+<p>afd-generator builds the AFD, a fixed-width text file used by employee time clocks in Brazil. Clock in and see the line it would generate.</p>
+<p>I released it in 2020 under the MIT license, and today it also runs in the management platform described above.</p>
+<a class="btn" href="https://github.com/guigralho/afd-generator">View on GitHub</a></div>
 <div class="demo afd"><code>composer require <span style="white-space:nowrap">guigralho/afd-generator</span></code>
-<form id="ponto"><label>Horário<input id="hora" type="text" inputmode="numeric" autocomplete="off" maxlength="5" value="09:00" pattern="([01][0-9]|2[0-3]):[0-5][0-9]" title="Use o formato 09:00" required></label><label>PIS<input id="pis" type="text" autocomplete="off" inputmode="numeric" maxlength="12" value="123123123" pattern="[0-9]{1,12}" required></label><button>Registrar ponto</button></form>
+<form id="ponto"><label>Time<input id="hora" type="text" inputmode="numeric" autocomplete="off" maxlength="5" value="09:00" pattern="([01][0-9]|2[0-3]):[0-5][0-9]" title="Use the format 09:00" required></label><label>Worker ID (PIS)<input id="pis" type="text" autocomplete="off" inputmode="numeric" maxlength="12" value="123123123" pattern="[0-9]{1,12}" required></label><button>Clock in</button></form>
 <div class="out" id="out" aria-live="polite"></div>
-<div class="key"><span class="f1">sequência</span><span class="f2">tipo</span><span class="f3">data</span><span class="f4">hora</span><span class="f5">PIS</span></div></div></div></section>
+<div class="key"><span class="f1">sequence</span><span class="f2">type</span><span class="f3">date</span><span class="f4">time</span><span class="f5">PIS</span></div></div></div></section>
 
 <section class="band" id="stack"><div class="in">
-<div class="head"><h2>Stack</h2><p>Toque em uma tecnologia para ver em quais projetos, e em que época, eu a usei.</p></div>
+<div class="head"><h2>Stack</h2><p>Tap a technology to see which projects I used it in, and when.</p></div>
 <div class="chips" id="chips"></div>
-<div class="head" style="margin:clamp(44px,6vw,72px) 0 22px"><h3>Linha do tempo</h3><p id="tcap" aria-live="polite">Do primeiro ao último commit de cada projeto. Em rosa, os que seguem ativos.</p></div>
+<div class="head" style="margin:clamp(44px,6vw,72px) 0 22px"><h3>Timeline</h3><p id="tcap" aria-live="polite">From the first to the last commit of each project. The pink ones are still active.</p></div>
 <div class="time" id="time"></div>
 </div></section>
 
 <section class="band tint" id="trajetoria"><div class="in">
-<div class="head"><h2>De estagiário a tech lead</h2><p>Fiz minha carreira praticamente na mesma casa. Entrei na Interaktiv como estagiário, e a empresa depois foi vendida para a CTC, onde estou hoje.</p></div>
+<div class="head"><h2>From intern to tech lead</h2><p>I've built my career in practically the same place. I joined Interaktiv as an intern, and the company was later sold to CTC, where I work today.</p></div>
 <div class="trip"><div class="year" id="year" aria-hidden="true">2026</div>
 <ol class="path" id="path">
-<li><h3>Estagiário</h3><p>Interaktiv, a partir de junho de 2012</p><p>Meu começo como desenvolvedor, no mesmo ano em que entrei em Ciência da Computação na Uninove. Concluí o bacharelado em 2015.</p></li>
-<li><h3>Desenvolvedor sênior</h3><p>Interaktiv, até janeiro de 2020</p><p>Cresci na empresa até chegar a sênior.</p></li>
-<li><h3>Desenvolvedor sênior e tech lead</h3><p>CTC, de janeiro de 2020 até hoje</p><p>Sigo programando e reviso o código do time.</p></li>
-<li><h3>O que levo disso</h3><p>Pagamentos, cobrança e integrações</p><p>Da emissão e conciliação de boletos à integração com Stripe e SAP. Falo português e inglês.</p></li>
+<li><h3>Intern</h3><p>Interaktiv, from June 2012</p><p>My start as a developer, in the same year I began studying Computer Science at Uninove. I completed my bachelor's degree in 2015.</p></li>
+<li><h3>Senior developer</h3><p>Interaktiv, until January 2020</p><p>I grew within the company until I reached senior level.</p></li>
+<li><h3>Senior developer and tech lead</h3><p>CTC, January 2020 to present</p><p>I still write code, and I review the team's.</p></li>
+<li><h3>What I bring from it</h3><p>Payments, billing and integrations</p><p>From issuing and reconciling boletos (Brazilian bank slips) to integrating with Stripe and SAP. I speak Portuguese and English.</p></li>
 </ol></div></div></section>
 </main>
 
 <footer class="band blue" id="contato"><svg class="rays" aria-hidden="true"></svg><div class="in foot">
-<h2>Vamos conversar</h2>
-<p class="lead" style="margin:0">Se você tem um sistema para construir ou um antigo para modernizar, me escreva.</p>
+<h2>Let's talk</h2>
+<p class="lead" style="margin:0">If you have a system to build or a legacy one to modernize, write to me.</p>
 <a class="btn" id="mail" href="mailto:guilhermegralho@gmail.com">guilhermegralho@gmail.com</a>
 <p class="links"><a href="https://www.linkedin.com/in/guilhermegralho">LinkedIn</a><a href="https://github.com/guigralho">GitHub</a></p>
 </div></footer>
 
 <script>
+/* Idioma: a página é escrita em inglês; PT traduz cada texto pelo original em inglês. */
+const pt=document.documentElement.lang==='pt-BR';
+const PT={
+"Projects":"Projetos",
+"Career":"Trajetória",
+"Contact":"Contato",
+"Senior full stack developer and tech lead with more than 14 years of experience. I build management systems with Laravel and React, modernize legacy systems and work on an AI agent platform.":"Desenvolvedor full stack sênior e tech lead, com mais de 14 anos de experiência. Construo sistemas de gestão com Laravel e React, modernizo sistemas antigos e trabalho em uma plataforma de agentes de IA.",
+"See projects":"Ver projetos",
+"Each line connects a technology to a project that uses it. Pick any name to follow its connections.":"Cada linha liga uma tecnologia a um projeto que a usa. Escolha qualquer nome para seguir as ligações.",
+"Each project comes with a small demo you can play with. The first three have private code, so the screens are illustrations and the data is made up.":"Cada projeto tem uma pequena demonstração para você mexer. Os três primeiros têm código privado: as telas são ilustrações e os dados são fictícios.",
+"Atlas, an AI agent platform":"Atlas, plataforma de agentes de IA",
+"2026 to present, team contribution":"2026 até hoje, contribuição em equipe",
+"An internal platform where anyone in the company can build AI agents connected to the data and tools they work with.":"Plataforma interna em que qualquer profissional monta agentes de IA ligados aos dados e às ferramentas do próprio trabalho.",
+"I mostly contribute to the connectors that link agents to other systems. The demo shows one of those features: the name a person types is matched to the right record before they approve the action.":"Contribuo principalmente nos conectores que ligam os agentes a outros sistemas. A demonstração mostra uma dessas entregas: o nome que a pessoa escreve vira o registro certo antes de ela aprovar a ação.",
+"I also worked on sales metrics for the agents, connector performance and rate limiting, and reviewed more than 100 of the team's pull requests.":"Também trabalhei em indicadores de vendas para os agentes, desempenho dos conectores e limite de requisições, e revisei mais de 100 pull requests do time.",
+"Built with":"Feito com",
+"Python, FastAPI, PostgreSQL, Redis, Temporal, Next.js, React and TypeScript":"Python, FastAPI, PostgreSQL, Redis, Temporal, Next.js, React e TypeScript",
+"Move proposal 1042 to Negotiation":"Passa a proposta 1042 para Negociação",
+"Request":"Pedido",
+"Agent":"Agente",
+"Connector":"Conector",
+"Approval":"Aprovação",
+"Change the stage of proposal 1042":"Alterar a fase da proposta 1042",
+"Negotiation":"Negociação",
+"stage no. 4":"fase nº 4",
+"Approve":"Aprovar",
+"Replay":"Ver de novo",
+"Done, proposal 1042 is now in Negotiation.":"Pronto, a proposta 1042 está em Negociação.",
+"Business management platform":"Plataforma de gestão empresarial",
+"2023 to present, API and front end":"2023 até hoje, API e front-end",
+"It follows the business from sales opportunity to billing and HR. I wrote most of the API's commits and also work on the front end, as part of a team.":"Acompanha a empresa da oportunidade de venda ao faturamento e ao RH. Sou o autor da maior parte dos commits da API e trabalho também no front-end, em equipe.",
+"Recent work includes an MCP server that lets people log hours by chatting with an AI assistant, and real-time sync between the GitHub board and the system's tasks.":"Entre as entregas recentes estão um servidor MCP, que permite apontar horas conversando com um assistente de IA, e a sincronização em tempo real entre o board do GitHub e as tarefas do sistema.",
+"Laravel, PHP 8.4, React, Redux Toolkit, Tailwind, MySQL, Redis and AWS":"Laravel, PHP 8.4, React, Redux Toolkit, Tailwind, MySQL, Redis e AWS",
+"Modernizing a condominium management system":"Modernização de um sistema de condomínios",
+"2026, in progress, solo project":"2026, em andamento, projeto solo",
+"I'm rewriting two legacy applications, the website with its customer area and the back office, as a single Laravel project. The goal is to keep every rule, record and file.":"Reescrevo dois aplicativos antigos, o site com área do cliente e o back-office, em um único projeto Laravel, com a meta de manter todas as regras, dados e arquivos.",
+"Custom commands migrate the data module by module and check the result against the original database. Files that used to be public get access control, and SHA-1 passwords give way to Laravel authentication.":"Comandos próprios levam os dados módulo a módulo e conferem o resultado contra o banco original. Arquivos que eram públicos ganham controle de acesso, e as senhas em SHA-1 dão lugar à autenticação do Laravel.",
+"Laravel, Inertia, React 19, TypeScript, Tailwind 4, shadcn/ui, MySQL, Pest and PHPStan":"Laravel, Inertia, React 19, TypeScript, Tailwind 4, shadcn/ui, MySQL, Pest e PHPStan",
+"Condominium Registry":"Cadastro de Condomínios",
+"Home | Contracts | Tasks | Log out":"Início | Contratos | Tarefas | Sair",
+"Name":"Nome",
+"Units":"Unid.",
+"Status":"Situação",
+"ACTIVE":"ATIVO",
+"PROPOSAL":"PROPOSTA",
+"Condominiums":"Condomínios",
+"Unit count":"Unidades",
+"Active":"Ativo",
+"Proposal":"Proposta",
+"Talk and transport scheduling":"Agenda de palestras e transporte",
+"2023 to present, personal project":"2023 até hoje, projeto pessoal",
+"It organizes who speaks, on what topic and when, for both visiting and outgoing speakers, with PDF programs and spreadsheet lists.":"Organiza quem fala, sobre qual tema e em que data, tanto para palestrantes recebidos quanto enviados, com programação em PDF e listas em planilha.",
+"It also tracks bus passengers for events, day by day. Tap the seats to see the total change.":"Também controla os passageiros dos ônibus para eventos, dia a dia. Toque nos lugares para ver a conta mudar.",
+"Laravel, Inertia, Vue 3, Tailwind, MySQL and Redis":"Laravel, Inertia, Vue 3, Tailwind, MySQL e Redis",
+"passengers":"passageiros",
+"for the day":"no dia",
+"Example with a R$ 45 fare":"Exemplo com passagem de R$ 45",
+"Photo capture for events":"Captura de fotos para eventos",
+"2019 to 2021, app and dashboard":"2019 a 2021, aplicativo e painel",
+"An app for photographers to take photos in the field. Images and their data are stored on the device and uploaded when it syncs, to a dashboard with events, photographers and permissions.":"Aplicativo para fotógrafos registrarem fotos em campo. As imagens e seus dados ficam guardados no aparelho e são enviados na sincronização, para um painel com eventos, fotógrafos e permissões.",
+"Take a few photos offline, then turn the connection on.":"Tire algumas fotos sem internet e depois ligue a conexão.",
+"Ionic 4, Angular 7, TypeScript, Cordova and Laravel 5.6":"Ionic 4, Angular 7, TypeScript, Cordova e Laravel 5.6",
+"Offline":"Sem internet",
+"On device:":"No aparelho:",
+"On dashboard:":"No painel:",
+"A PHP package for time clock files":"Um pacote PHP para arquivos de ponto",
+"afd-generator builds the AFD, a fixed-width text file used by employee time clocks in Brazil. Clock in and see the line it would generate.":"O afd-generator monta o AFD, arquivo de texto de posições fixas usado por relógios de ponto no Brasil. Registre um ponto e veja a linha que ele geraria.",
+"I released it in 2020 under the MIT license, and today it also runs in the management platform described above.":"Publiquei em 2020 com licença MIT, e hoje ele também roda na plataforma de gestão descrita acima.",
+"View on GitHub":"Ver no GitHub",
+"Time":"Horário",
+"Worker ID (PIS)":"PIS",
+"Clock in":"Registrar ponto",
+"sequence":"sequência",
+"type":"tipo",
+"date":"data",
+"time":"hora",
+"Tap a technology to see which projects I used it in, and when.":"Toque em uma tecnologia para ver em quais projetos, e em que época, eu a usei.",
+"Timeline":"Linha do tempo",
+"From the first to the last commit of each project. The pink ones are still active.":"Do primeiro ao último commit de cada projeto. Em rosa, os que seguem ativos.",
+"From intern to tech lead":"De estagiário a tech lead",
+"I've built my career in practically the same place. I joined Interaktiv as an intern, and the company was later sold to CTC, where I work today.":"Fiz minha carreira praticamente na mesma casa. Entrei na Interaktiv como estagiário, e a empresa depois foi vendida para a CTC, onde estou hoje.",
+"Intern":"Estagiário",
+"Interaktiv, from June 2012":"Interaktiv, a partir de junho de 2012",
+"My start as a developer, in the same year I began studying Computer Science at Uninove. I completed my bachelor's degree in 2015.":"Meu começo como desenvolvedor, no mesmo ano em que entrei em Ciência da Computação na Uninove. Concluí o bacharelado em 2015.",
+"Senior developer":"Desenvolvedor sênior",
+"Interaktiv, until January 2020":"Interaktiv, até janeiro de 2020",
+"I grew within the company until I reached senior level.":"Cresci na empresa até chegar a sênior.",
+"Senior developer and tech lead":"Desenvolvedor sênior e tech lead",
+"CTC, January 2020 to present":"CTC, de janeiro de 2020 até hoje",
+"I still write code, and I review the team's.":"Sigo programando e reviso o código do time.",
+"What I bring from it":"O que levo disso",
+"Payments, billing and integrations":"Pagamentos, cobrança e integrações",
+"From issuing and reconciling boletos (Brazilian bank slips) to integrating with Stripe and SAP. I speak Portuguese and English.":"Da emissão e conciliação de boletos à integração com Stripe e SAP. Falo português e inglês.",
+"Let's talk":"Vamos conversar",
+"If you have a system to build or a legacy one to modernize, write to me.":"Se você tem um sistema para construir ou um antigo para modernizar, me escreva.",
+"Main":"Principal",
+"Technologies":"Tecnologias",
+"becomes":"vira",
+"Modules":"Módulos",
+"Compare the old screen with the new one":"Comparar a tela antiga com a nova",
+"Day":"Dia",
+"Take photo":"Tirar foto",
+"Use the format 09:00":"Use o formato 09:00",
+"Atlas, AI agents":"Atlas, agentes de IA",
+"Business management":"Gestão empresarial",
+"Condominium system":"Sistema de condomínios",
+"Talk scheduling":"Agenda de palestras",
+"Photo capture":"Captura de fotos",
+"Sales":"Comercial",
+"Opportunities, proposals, targets and pipeline.":"Oportunidades, propostas, metas e pipeline.",
+"Opportunity":"Oportunidade",
+"Contract":"Contrato",
+"Contracts":"Contratos",
+"Phases, warranties, documents and renewals.":"Fases, garantias, documentos e renovações.",
+"Start":"Início",
+"Execution":"Execução",
+"Delivery":"Entrega",
+"Warranty":"Garantia",
+"Finance":"Financeiro",
+"Revenue forecast, taxes and SAP integration.":"Previsão de receita, impostos e integração com SAP.",
+"Actual and forecast":"Realizado e previsto",
+"HR":"RH",
+"Vacation approval, time tracking and org chart.":"Férias com aprovação, ponto e organograma.",
+"Operations":"Operação",
+"Integrations":"Integrações",
+"GitHub, Microsoft, SAP, SendGrid and MCP.":"GitHub, Microsoft, SAP, SendGrid e MCP.",
+"System":"Sistema",
+"Friday":"Sexta",
+"Saturday":"Sábado",
+"Sunday":"Domingo",
+"Seat":"Lugar",
+"Connected":"Conectado",
+"Python and FastAPI":"Python e FastAPI",
+"MCP servers":"Servidores MCP",
+"Quality and delivery":"Qualidade e entrega",
+"Other experience":"Outras experiências",
+"Ionic and Cordova":"Ionic e Cordova",
+"Stripe and boletos":"Stripe e boletos",
+"CakePHP extranet":"Extranet em CakePHP",
+"Sales team":"Vendas"
+};
+const t=s=>pt&&PT[s]||s;
 {
-const P=[['atlas','Atlas, agentes de IA'],['gestao','Gestão empresarial'],['cond','Sistema de condomínios'],['agenda','Agenda de palestras'],['afd','afd-generator'],['fotos','Captura de fotos']];
+if(pt){
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode,k=n.data.trim();if(PT[k])n.data=n.data.replace(k,()=>PT[k])}
+for(const a of['aria-label','title'])for(const e of document.querySelectorAll(`[${a}]`))e.setAttribute(a,t(e.getAttribute(a)));
+document.querySelector('meta[name=description]').content="Desenvolvedor full stack sênior e tech lead. Laravel, React e agentes de IA, com projetos que você pode experimentar.";
+}
+const a=document.getElementById('lang');
+if(pt){a.textContent='English';a.lang='en';a.href='?lang=en'}
+a.onclick=e=>{e.preventDefault();const u=new URL(location);u.searchParams.set('lang',pt?'en':'pt');u.hash='';history.replaceState(null,'',u);location.reload()};
+document.documentElement.classList.remove('i18n-wait');
+}
+{
+const P=[['atlas',t('Atlas, AI agents')],['gestao',t('Business management')],['cond',t('Condominium system')],['agenda',t('Talk scheduling')],['afd','afd-generator'],['fotos',t('Photo capture')]];
 const T=[['PHP','gestao cond agenda afd fotos'],['Laravel','gestao cond agenda fotos'],['Python','atlas'],['PostgreSQL','atlas'],['MySQL','gestao cond agenda'],['Redis','atlas gestao agenda'],['MCP','gestao'],['AWS','gestao'],['React','atlas gestao cond'],['Tailwind','atlas gestao cond agenda'],['Inertia','cond agenda'],['TypeScript','atlas cond fotos'],['Vue','agenda'],['Angular','fotos'],['Ionic','fotos']].map(([n,u])=>[n,u.split(' ')]);
 const map=document.getElementById('map'),svg=map.querySelector('svg'),cap=document.getElementById('cap'),idle=cap.textContent;
 map.querySelector('.t').innerHTML=T.map(([n])=>`<button type="button" data-t="${n}" aria-pressed="false">${n}</button>`).join('');
@@ -315,7 +476,7 @@ svg.innerHTML=L.map(([t,p])=>`<path data-a="${t}" data-b="${p}"/>`).join('');
 const paths=[...svg.children];let pin=null;
 function draw(){const m=map.getBoundingClientRect(),at=q=>map.querySelector(q).getBoundingClientRect();
  for(const e of paths){const a=at(`[data-t="${e.dataset.a}"]`),b=at(`[data-p="${e.dataset.b}"]`),x=a.right-m.left+2,y=a.top+a.height/2-m.top,X=b.left-m.left-2,Y=b.top+b.height/2-m.top,c=(X-x)/2;e.setAttribute('d',`M${x} ${y}C${x+c} ${y} ${X-c} ${Y} ${X} ${Y}`)}}
-const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a.at(-1);
+const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+(pt?' e ':' and ')+a.at(-1);
 function show(b){const t=b?.dataset.t,p=b?.dataset.p;map.classList.toggle('on-any',!!b);
  for(const e of paths)e.classList.toggle('on',!!b&&(e.dataset.a===t||e.dataset.b===p));
  for(const x of btn){x.classList.toggle('on',!!b&&(x===b||L.some(([a,c])=>(a===t&&c===x.dataset.p)||(c===p&&a===x.dataset.t))));x.setAttribute('aria-pressed',x===pin)}
@@ -344,11 +505,11 @@ d.querySelector('.again').onclick=play;seen(d,()=>{if(!calm)play()})}
 {const d=$('#gestao'),st=d.querySelector('.stage'),say=d.querySelector('.say'),tabs=d.querySelector('.tabs');
 const R=(x,y,w,h,f,c='',s='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="7" fill="${f}" class="${c}" style="${s}"/>`,X=(x,y,t,a='')=>`<text x="${x}" y="${y}" ${a}>${t}</text>`;
 const col=(x,t)=>R(x,14,121,222,'#e2e5fb')+X(x+12,38,t);
-const M=[['Comercial','Oportunidades, propostas, metas e pipeline.',()=>col(6,'Oportunidade')+col(139,'Proposta')+col(272,'Contrato')+R(16,124,101,46,'#fff')+R(16,180,101,46,'#fff')+R(149,124,101,46,'#fff')+R(282,124,101,46,'#fff')+`<g class="hop">${R(16,54,101,58,'#ff5f9e')}${R(27,67,56,8,'#fff')}${R(27,85,76,8,'#ffd3e4')}</g>`],
-['Contratos','Fases, garantias, documentos e renovações.',()=>['Início','Execução','Entrega','Garantia'].map((t,i)=>X(14,48+i*54,t)+R(96,30+i*54,290,28,'#e2e5fb')+R(96+[0,56,150,214][i],30+i*54,[82,122,84,76][i],28,['#2430d6','#2430d6','#6f7bff','#ff5f9e'][i],'gx',`animation-delay:${i*.18}s`)).join('')],
-['Financeiro','Previsão de receita, impostos e integração com SAP.',()=>[60,84,76,112,130,150,172].map((h,i)=>R(20+i*53,226-h,38,h,i>4?'#ffb0d0':'#2430d6','gy',`animation-delay:${i*.08}s`)).join('')+`<path class="run" d="M39 150L92 126L145 132L198 98L251 80L304 60L357 38" fill="none" stroke="#11132b" stroke-width="3"/>`+X(20,30,'Realizado e previsto')],
-['RH','Férias com aprovação, ponto e organograma.',()=>['M200 66V108M70 108H330M70 108V142M200 108V142M330 108V142'].map(p=>`<path d="${p}" pathLength="1" class="tr" fill="none" stroke="#6f7bff" stroke-width="3"/>`).join('')+[[200,46,30,'#ff5f9e'],[70,166,26,'#2430d6'],[200,166,26,'#2430d6'],[330,166,26,'#2430d6']].map(([x,y,r,f],i)=>`<g class="po" style="animation-delay:${i*.16}s"><circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/><circle cx="${x}" cy="${y-7}" r="${r*.3}" fill="#fff"/><path d="M${x-r*.52} ${y+r*.58}a${r*.52} ${r*.52} 0 0 1 ${r*1.04} 0z" fill="#fff"/></g>`).join('')+['Vendas','Projetos','Operação'].map((t,i)=>X(70+i*130,216,t,'text-anchor="middle"')).join('')],
-['Integrações','GitHub, Microsoft, SAP, SendGrid e MCP.',()=>{const P=[[72,50,'GitHub'],[328,50,'Microsoft'],[60,150,'SAP'],[340,150,'SendGrid'],[200,220,'MCP']];return P.map(([x,y])=>`<path class="run" d="M${x} ${y}L200 116" stroke="#ff5f9e" stroke-width="3"/>`).join('')+P.map(([x,y,t],i)=>`<g class="po" style="animation-delay:${i*.1}s">${R(x-50,y-20,100,40,'#fff')}${X(x,y+5,t,'text-anchor="middle"')}</g>`).join('')+R(148,90,104,52,'#2430d6')+X(200,121,'Sistema','text-anchor="middle" style="fill:#fff"')}]];
+const M=[[t('Sales'),t('Opportunities, proposals, targets and pipeline.'),()=>col(6,t('Opportunity'))+col(139,t('Proposal'))+col(272,t('Contract'))+R(16,124,101,46,'#fff')+R(16,180,101,46,'#fff')+R(149,124,101,46,'#fff')+R(282,124,101,46,'#fff')+`<g class="hop">${R(16,54,101,58,'#ff5f9e')}${R(27,67,56,8,'#fff')}${R(27,85,76,8,'#ffd3e4')}</g>`],
+[t('Contracts'),t('Phases, warranties, documents and renewals.'),()=>[t('Start'),t('Execution'),t('Delivery'),t('Warranty')].map((t,i)=>X(14,48+i*54,t)+R(96,30+i*54,290,28,'#e2e5fb')+R(96+[0,56,150,214][i],30+i*54,[82,122,84,76][i],28,['#2430d6','#2430d6','#6f7bff','#ff5f9e'][i],'gx',`animation-delay:${i*.18}s`)).join('')],
+[t('Finance'),t('Revenue forecast, taxes and SAP integration.'),()=>[60,84,76,112,130,150,172].map((h,i)=>R(20+i*53,226-h,38,h,i>4?'#ffb0d0':'#2430d6','gy',`animation-delay:${i*.08}s`)).join('')+`<path class="run" d="M39 150L92 126L145 132L198 98L251 80L304 60L357 38" fill="none" stroke="#11132b" stroke-width="3"/>`+X(20,30,t('Actual and forecast'))],
+[t('HR'),t('Vacation approval, time tracking and org chart.'),()=>['M200 66V108M70 108H330M70 108V142M200 108V142M330 108V142'].map(p=>`<path d="${p}" pathLength="1" class="tr" fill="none" stroke="#6f7bff" stroke-width="3"/>`).join('')+[[200,46,30,'#ff5f9e'],[70,166,26,'#2430d6'],[200,166,26,'#2430d6'],[330,166,26,'#2430d6']].map(([x,y,r,f],i)=>`<g class="po" style="animation-delay:${i*.16}s"><circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/><circle cx="${x}" cy="${y-7}" r="${r*.3}" fill="#fff"/><path d="M${x-r*.52} ${y+r*.58}a${r*.52} ${r*.52} 0 0 1 ${r*1.04} 0z" fill="#fff"/></g>`).join('')+[t('Sales team'),t('Projects'),t('Operations')].map((t,i)=>X(70+i*130,216,t,'text-anchor="middle"')).join('')],
+[t('Integrations'),t('GitHub, Microsoft, SAP, SendGrid and MCP.'),()=>{const P=[[72,50,'GitHub'],[328,50,'Microsoft'],[60,150,'SAP'],[340,150,'SendGrid'],[200,220,'MCP']];return P.map(([x,y])=>`<path class="run" d="M${x} ${y}L200 116" stroke="#ff5f9e" stroke-width="3"/>`).join('')+P.map(([x,y,t],i)=>`<g class="po" style="animation-delay:${i*.1}s">${R(x-50,y-20,100,40,'#fff')}${X(x,y+5,t,'text-anchor="middle"')}</g>`).join('')+R(148,90,104,52,'#2430d6')+X(200,121,t('System'),'text-anchor="middle" style="fill:#fff"')}]];
 tabs.innerHTML=M.map(m=>`<button type="button">${m[0]}</button>`).join('');let i=0,timer;
 const show=k=>{i=k;[...tabs.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===k));st.innerHTML=`<svg viewBox="0 0 400 250" aria-hidden="true">${M[k][2]()}</svg>`;say.textContent=M[k][1]};
 [...tabs.children].forEach((b,k)=>b.onclick=()=>{clearInterval(timer);show(k)});show(0);
@@ -362,11 +523,11 @@ c.onpointerdown=e=>{drag=true;c.setPointerCapture(e.pointerId);mv(e)};c.onpointe
 seen(c,async()=>{if(calm)return;for(const[a,b]of[[50,88],[88,14],[14,42]]){const t0=performance.now();await new Promise(done=>{const f=t=>{if(!auto)return done();const k=Math.min(1,Math.max(0,(t-t0)/1000)),e=k<.5?2*k*k:1-2*(1-k)**2;r.value=a+(b-a)*e;set(a+(b-a)*e);k<1?requestAnimationFrame(f):done()};requestAnimationFrame(f)})}},.6)}
 
 /* Ônibus */
-{const d=$('#onibus'),bus=d.querySelector('.bus'),tabs=d.querySelector('.tabs'),D={'Sexta':[1,2,3,5,8,9,10,15,16,22],'Sábado':[1,2,3,4,5,8,9,10,11,12,13,15,16,17,18,19,22,23,24,26],'Domingo':[1,2,4,8,9,11,15,17,18,22,23,24,25]};
-const S=Object.fromEntries(Object.entries(D).map(([k,v])=>[k,new Set(v)]));let day='Sábado',job=0;
+{const d=$('#onibus'),bus=d.querySelector('.bus'),tabs=d.querySelector('.tabs'),D={[t('Friday')]:[1,2,3,5,8,9,10,15,16,22],[t('Saturday')]:[1,2,3,4,5,8,9,10,11,12,13,15,16,17,18,19,22,23,24,26],[t('Sunday')]:[1,2,4,8,9,11,15,17,18,22,23,24,25]};
+const S=Object.fromEntries(Object.entries(D).map(([k,v])=>[k,new Set(v)]));let day=t('Saturday'),job=0;
 tabs.innerHTML=Object.keys(D).map(k=>`<button type="button">${k}</button>`).join('');
-bus.innerHTML=Array.from({length:28},(_,i)=>(i===14?'<hr>':'')+`<button type="button" aria-label="Lugar ${i+1}">${i+1}</button>`).join('');const seats=[...bus.querySelectorAll('button')];
-const sum=n=>{$('#pas').textContent=n;$('#val').textContent='R$ '+(n*45).toLocaleString('pt-BR')};
+bus.innerHTML=Array.from({length:28},(_,i)=>(i===14?'<hr>':'')+`<button type="button" aria-label="${t('Seat')} ${i+1}">${i+1}</button>`).join('');const seats=[...bus.querySelectorAll('button')];
+const sum=n=>{$('#pas').textContent=n;$('#val').textContent='R$ '+(n*45).toLocaleString(pt?'pt-BR':'en-US')};
 const paint=()=>{job++;seats.forEach((b,i)=>b.setAttribute('aria-pressed',S[day].has(i+1)));sum(S[day].size);[...tabs.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===day))};
 const fill=async()=>{paint();if(calm)return;const id=job;seats.forEach(b=>b.setAttribute('aria-pressed',false));let n=0;for(const k of[...S[day]]){await wait(55);if(id!==job)return;seats[k-1].setAttribute('aria-pressed',true);sum(++n)}};
 [...tabs.children].forEach(b=>b.onclick=()=>{day=b.textContent;fill()});
@@ -378,7 +539,7 @@ const dot=c=>`<i style="background:linear-gradient(160deg,${c} 55%,#2430d6 56%)"
 const nums=()=>{$('#nq').textContent=q.length;$('#np').textContent=up};
 async function send(){if(busy)return;busy=true;while(on&&q.length){await wait(calm?0:420);if(!on)break;const c=q.shift();qa.firstElementChild?.remove();up++;qb.insertAdjacentHTML('beforeend',dot(c));while(qb.children.length>5)qb.firstElementChild.remove();nums()}busy=false}
 const snap=()=>{if(q.length>7)return;const c=C[n++%C.length];q.push(c);qa.insertAdjacentHTML('beforeend',dot(c));d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash');nums();if(on)send()};
-const net=v=>{on=v;sw.setAttribute('aria-checked',v);sw.lastElementChild.textContent=v?'Conectado':'Sem internet';if(v)send()};
+const net=v=>{on=v;sw.setAttribute('aria-checked',v);sw.lastElementChild.textContent=v?t('Connected'):'Sem internet';if(v)send()};
 d.querySelector('.shut').onclick=()=>{auto=false;snap()};sw.onclick=()=>{auto=false;net(!on)};
 seen(d,async()=>{for(let k=0;k<4;k++){if(!auto)return;snap();await wait(calm?0:600)}await wait(calm?0:600);if(auto)net(true)})}
 
@@ -391,11 +552,11 @@ $('#hora').oninput=e=>{const d=e.target.value.replace(/\D/g,'').slice(0,4);e.tar
 $('#ponto').onsubmit=e=>{e.preventDefault();const pis=$('#pis').value.replace(/\D/g,''),h=$('#hora').value.slice(0,5);if(!pis||!h)return;add(h,pis);const[a,b]=h.split(':').map(Number),t=(a*60+b+180)%1440;$('#hora').value=p(t/60|0,2)+':'+p(t%60,2)}}
 
 /* Stack e linha do tempo */
-{const G=[['Back-end',[['PHP','ext fotos afd agenda gestao cond'],['Laravel','fotos agenda gestao cond'],['Python e FastAPI','atlas'],['Servidores MCP','gestao'],['PostgreSQL','atlas'],['MySQL','agenda gestao cond'],['Redis','agenda gestao atlas']]],
+{const G=[['Back-end',[['PHP','ext fotos afd agenda gestao cond'],['Laravel','fotos agenda gestao cond'],[t('Python and FastAPI'),'atlas'],[t('MCP servers'),'gestao'],['PostgreSQL','atlas'],['MySQL','agenda gestao cond'],['Redis','agenda gestao atlas']]],
 ['Front-end',[['React','gestao cond atlas'],['Vue 3','agenda'],['TypeScript','fotos cond atlas'],['Inertia','agenda cond'],['Tailwind CSS','agenda gestao cond atlas'],['Redux Toolkit','gestao']]],
-['Qualidade e entrega',[['Pest','cond'],['PHPUnit','agenda gestao'],['PHPStan','cond'],['Docker','agenda gestao cond atlas'],['GitHub Actions','gestao atlas'],['AWS','gestao']]],
-['Outras experiências',[['CakePHP','ext'],['Angular','fotos'],['Ionic e Cordova','fotos'],['Lumen'],['RabbitMQ'],['Stripe e boletos'],['React Native'],['Azure']]]];
-const W=[['ext','Extranet em CakePHP',2017.03,2017.12],['fotos','Captura de fotos',2019.16,2021.02],['afd','afd-generator',2020.99,2023.8],['agenda','Agenda de palestras',2023.02,2027,1],['gestao','Gestão empresarial',2023.62,2027,1],['cond','Sistema de condomínios',2026.86,2027,1],['atlas','Atlas',2026.9,2027,1]];
+[t('Quality and delivery'),[['Pest','cond'],['PHPUnit','agenda gestao'],['PHPStan','cond'],['Docker','agenda gestao cond atlas'],['GitHub Actions','gestao atlas'],['AWS','gestao']]],
+[t('Other experience'),[['CakePHP','ext'],['Angular','fotos'],[t('Ionic and Cordova'),'fotos'],['Lumen'],['RabbitMQ'],[t('Stripe and boletos')],['React Native'],['Azure']]]];
+const W=[['ext',t('CakePHP extranet'),2017.03,2017.12],['fotos',t('Photo capture'),2019.16,2021.02],['afd','afd-generator',2020.99,2023.8],['agenda',t('Talk scheduling'),2023.02,2027,1],['gestao',t('Business management'),2023.62,2027,1],['cond',t('Condominium system'),2026.86,2027,1],['atlas','Atlas',2026.9,2027,1]];
 const chips=$('#chips'),time=$('#time'),cap=$('#tcap'),idle=cap.textContent;
 chips.innerHTML=G.map(([h,l])=>`<div><h3>${h}</h3><div>${l.map(([n,u])=>u?`<button type="button" aria-pressed="false" data-u="${u}">${n}</button>`:`<span>${n}</span>`).join('')}</div></div>`).join('');
 time.innerHTML='<div class="row"><span></span><div class="track yrs">'+Array.from({length:10},(_,i)=>`<span style="position:static;background:none!important">${2017+i}</span>`).join('')+'</div></div>'+W.map(([k,n,a,b,now],i)=>`<div class="row" data-k="${k}"><span>${n}</span><div class="track"><span class="bar2 ${now?'now':''}" style="left:${(a-2017)*10}%;width:${(b-a)*10}%;transition-delay:${i*.09}s"></span></div></div>`).join('');
