@@ -169,9 +169,9 @@ pre i{font-style:normal;color:var(--pink)}
 .sw[aria-checked=true] i{background:#ff5f9e}.sw[aria-checked=true] i::after{left:21px}
 /* afd */
 .afd{display:grid;gap:16px;background:#0c0f2e;color:#fff}
-.afd form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
-.afd label{display:grid;gap:5px;font-size:15px;flex:1 1 130px}
-.afd input{font:16px "JetBrains Mono",monospace;height:46px;border-radius:8px;border:2px solid #6f78c9;background:#191e4d;color:#fff;padding:0 12px;width:100%;color-scheme:dark}
+.afd form{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) auto;gap:12px;align-items:end}
+.afd label{display:grid;gap:5px;font-size:15px}
+.afd input{font:16px "JetBrains Mono",monospace;height:46px;border-radius:8px;border:2px solid #6f78c9;background:#191e4d;color:#fff;padding:0 12px;width:100%;min-width:0;margin:0;-webkit-appearance:none;appearance:none}
 .demo.afd button{background:#ffb0d0;color:#11132b;min-height:46px}
 .out{font:clamp(13px,1.15vw,15px)/1.9 "JetBrains Mono",monospace;overflow-x:auto;min-height:8.2em;white-space:nowrap}
 .out div:last-child span{animation:pop .3s backwards;display:inline-block}
@@ -204,7 +204,9 @@ pre i{font-style:normal;color:var(--pink)}
 .map path.on{stroke-dasharray:9 7;animation:run2 .8s linear infinite}@keyframes run2{to{stroke-dashoffset:-32}}
 .paused *,.paused{animation-play-state:paused!important}
 @media(max-width:900px){.pj .in,.trip{grid-template-columns:minmax(0,1fr)}.pj.alt .in>:first-child{order:0}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.year{position:static}}
-@media(max-width:560px){.photo{grid-template-columns:minmax(0,140px) minmax(0,1fr)}.demo .sw{padding:0 10px;gap:9px}.view{height:200px}.bus{gap:6px;padding:12px 34px 12px 12px}.bus::after{width:14px;right:10px}.chips{grid-template-columns:minmax(0,1fr)}.cmp{height:420px}.flow span{font-size:13px}.new{padding:16px 14px}.old table{width:calc(100% - 12px);margin:0 6px}.old th,.old td{padding:6px 4px;font-size:13px}}
+@media(max-width:560px){.afd form{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.afd form button{grid-column:1/-1}.afd code{font-size:14px}.photo{grid-template-columns:minmax(0,140px) minmax(0,1fr)}.demo .sw{padding:0 10px;gap:9px}.view{height:200px}.bus{gap:6px;padding:12px 34px 12px 12px}.bus::after{width:14px;right:10px}.chips{grid-template-columns:minmax(0,1fr)}.cmp{height:420px}.flow span{font-size:13px}.new{padding:16px 14px}.old table{width:calc(100% - 12px);margin:0 6px}.old th,.old td{padding:6px 4px;font-size:13px}}
+button{-webkit-tap-highlight-color:transparent}
+@media(max-width:360px){.photo{grid-template-columns:minmax(0,112px) minmax(0,1fr);gap:14px}.demo .sw{font-size:14px}.q i{width:36px;height:36px}.tag{font-size:13px;padding:5px 7px}.out{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
@@ -271,8 +273,8 @@ pre i{font-style:normal;color:var(--pink)}
 <p>O afd-generator monta o AFD, arquivo de texto de posições fixas usado por relógios de ponto no Brasil. Registre um ponto e veja a linha que ele geraria.</p>
 <p>Publiquei em 2020 com licença MIT, e hoje ele também roda na plataforma de gestão descrita acima.</p>
 <a class="btn" href="https://github.com/guigralho/afd-generator">Ver no GitHub</a></div>
-<div class="demo afd"><code>composer require guigralho/afd-generator</code>
-<form id="ponto"><label>Horário<input type="time" id="hora" value="09:00" required></label><label>PIS do funcionário<input id="pis" inputmode="numeric" maxlength="12" value="123123123" pattern="[0-9]{1,12}" required></label><button>Registrar ponto</button></form>
+<div class="demo afd"><code>composer require <span style="white-space:nowrap">guigralho/afd-generator</span></code>
+<form id="ponto"><label>Horário<input id="hora" type="text" inputmode="numeric" autocomplete="off" maxlength="5" value="09:00" pattern="([01][0-9]|2[0-3]):[0-5][0-9]" title="Use o formato 09:00" required></label><label>PIS<input id="pis" type="text" autocomplete="off" inputmode="numeric" maxlength="12" value="123123123" pattern="[0-9]{1,12}" required></label><button>Registrar ponto</button></form>
 <div class="out" id="out" aria-live="polite"></div>
 <div class="key"><span class="f1">sequência</span><span class="f2">tipo</span><span class="f3">data</span><span class="f4">hora</span><span class="f5">PIS</span></div></div></div></section>
 
@@ -385,6 +387,7 @@ seen(d,async()=>{for(let k=0;k<4;k++){if(!auto)return;snap();await wait(calm?0:6
 const now=new Date(),day=p(now.getDate(),2)+p(now.getMonth()+1,2)+now.getFullYear();
 const add=(h,pis)=>{L.push([p(L.length+1,9),'3',day,h.replace(':',''),p(pis,12)]);out.innerHTML=L.slice(-4).map(r=>'<div>'+r.map((x,i)=>`<span class="f${i+1}" style="animation-delay:${i*.12}s">${x}</span>`).join('')+'</div>').join('')};
 add('09:00','123123123');
+$('#hora').oninput=e=>{const d=e.target.value.replace(/\D/g,'').slice(0,4);e.target.value=d.length>2?d.slice(0,2)+':'+d.slice(2):d};
 $('#ponto').onsubmit=e=>{e.preventDefault();const pis=$('#pis').value.replace(/\D/g,''),h=$('#hora').value.slice(0,5);if(!pis||!h)return;add(h,pis);const[a,b]=h.split(':').map(Number),t=(a*60+b+180)%1440;$('#hora').value=p(t/60|0,2)+':'+p(t%60,2)}}
 
 /* Stack e linha do tempo */
